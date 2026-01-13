@@ -1,0 +1,5 @@
+{
+  "name": "Celtx Script Viewer",
+  "description": "A professional web-based viewer for .celtx files, allowing screenwriters to preview and navigate their scripts directly in the browser with authentic screenplay formatting.",
+  "requestFramePermissions": []
+}
